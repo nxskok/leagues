@@ -14,7 +14,7 @@ conflicts_prefer(dplyr::lag)
 conflicts_prefer(dplyr::filter)
 ```
 
-
+use decimal odds, not fractional
 
 
 ```{r}
@@ -23,7 +23,7 @@ lines <- readLines(filename)
 lines
 ```
 
-get (decimal) odds and reformat
+reformat
 
 ```{r}
 enframe(lines) %>%
@@ -32,9 +32,8 @@ filter(!str_detect(value, "^$")) %>%
   filter(!str_detect(value, "\\t"))%>% 
   filter(!str_detect(value, "Stats")) %>% 
   filter(!str_detect(value, "logo")) %>% 
-  separate(value, into = c("o1", "o2"), convert = TRUE, remove = FALSE, sep = "/") %>% 
-  mutate(numberical = as.double(o1) / as.double(o2)) %>% 
-  mutate(first = !is.na(lead(numberical, 2)) & is.na(lead(numberical, 1))) %>% 
+  mutate(numberical = as.double(value)) %>% 
+    mutate(first = !is.na(lead(numberical, 2)) & is.na(lead(numberical, 1))) %>% 
   mutate(first_team = ifelse(first, value, NA),
          second_team = ifelse(lag(first, 1), value, NA),
          group = cumsum(first)) %>% 
@@ -52,12 +51,45 @@ pivot_wider(names_from = col_name, values_from = item) %>%
   unnest_wider(odds, names_sep = "_") %>% 
   select(r = group, first, second, starts_with("odds")) -> all_odds
 all_odds
+
+
 ```
 
-screenshot page, then upload to google photos, then open in Brave, then select text
-might work easier if the thing.txt is just teams and odds
 
-no, use Brave
+
+get (decimal) odds and reformat (below is for fractional odds)
+
+```{r}
+# enframe(lines) %>%
+# filter(!str_detect(value, "^$")) %>% 
+#   filter(!str_detect(value, "^[wdl]+$")) %>%
+#   filter(!str_detect(value, "\\t"))%>% 
+#   filter(!str_detect(value, "Stats")) %>% 
+#   filter(!str_detect(value, "logo")) 
+# %>% 
+#   separate(value, into = c("o1", "o2"), convert = TRUE, remove = FALSE, sep = "/") %>% 
+#   mutate(numberical = as.double(o1) / as.double(o2)) %>% 
+#   mutate(first = !is.na(lead(numberical, 2)) & is.na(lead(numberical, 1))) %>% 
+#   mutate(first_team = ifelse(first, value, NA),
+#          second_team = ifelse(lag(first, 1), value, NA),
+#          group = cumsum(first)) %>% 
+#   mutate(item = coalesce(first_team, second_team, as.character(numberical))) %>% 
+#   drop_na(item) %>% 
+#   mutate(col_name = case_when(
+#     !is.na(first_team) ~ "first",
+#     !is.na(second_team) ~ "second",
+#     !is.na(numberical) ~ "odds",
+#     TRUE ~ "error"
+#   )) %>% 
+#   select(group, item, col_name) %>% 
+# pivot_wider(names_from = col_name, values_from = item) %>%
+#   unnest_legacy(first, second) %>% 
+#   unnest_wider(odds, names_sep = "_") %>% 
+#   select(r = group, first, second, starts_with("odds")) -> all_odds
+# all_odds
+```
+
+
 
 then convert these to probabilities and find lambdas, as before
 

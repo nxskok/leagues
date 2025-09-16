@@ -13,7 +13,7 @@ last_posterior_date=function() {
 }
 
 read_prior=function(league_name,year) {
-  fname=str_c("~/Documents/r-projects/ratings/",league_name,year,"_prior.csv")
+  fname=str_c("../world-football/fit/",league_name,year,"_prior.csv")
   read_csv(fname) %>% select(id, sw_id, team=name)
 }
 

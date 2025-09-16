@@ -1,24 +1,26 @@
+
+# 2025-07-20 predict-the-football
+
+edit this to work with thing.txt also
+
 ## packages
 
 ```{r}
 library(tidyverse)
 library(lubridate)
 library(rvest)
+library(stringdist)
 library(conflicted)
 conflict_prefer("filter", "dplyr")
+conflicts_prefer(tidyr::extract)
 source("20180726_functions.R")
 source("stats_functions.R")
+source("ptf_functions.R")
+options(dplyr.summarise.inform = FALSE)
 ```
 
 
 ## get latest preds
-
-```{r}
-# tmpname <- str_c(tempfile("stats_", "."), ".txt")
-# cmd <- str_c("./stats.sh | tee ", tmpname)
-# cmd
-# system(cmd)
-```
 
 
 log in
@@ -62,7 +64,154 @@ d %>% unnest(form) %>%
 
 ```
 
+get predictions and select ones we actually want
 
+```{r}
+wanted <- c("swe_allsvenskan_2025.rds", 
+            "sco_premiership_2025-2026.rds",
+            "eng_championship_2025-2026.rds",
+            "eng_premier-league_2025-2026.rds",
+            "fra_ligue-1_2025-2026.rds",
+            "esp_primera-division_2025-2026.rds",
+            "ger_bundesliga_2025-2026.rds",
+            "ita_serie-a_2025-2026.rds",
+            "gre_super-league_2025-2026.rds"
+            ) # add others here as they start
+predictions <- read_rds("../world-football/predictions.rds")
+# View(predictions, "wf_predictions")
+predictions %>% mutate(match = str_c(t1, " v ", t2)) %>% 
+  select(fname, match, ppd) %>% 
+  filter(fname %in% wanted) -> preds1
+preds1
+```
+
+reread ptfs
+
+```{r}
+ptf <- read_csv(tmpname)
+ptf %>% mutate(r = row_number()) -> ptf
+ptf
+```
+
+match up
+
+```{r}
+preds1 %>% mutate(which = amatch(match, ptf$game, method = "lcs", maxDist = 25)) %>% 
+  mutate(ptf_match = ptf$game[which]) %>% 
+  select(match, ptf_match, ppd) %>% 
+  drop_na() %>% left_join(ptf, join_by(ptf_match == game)) %>% 
+  # unnest(ppd)
+  select(match, ptf_match, ppd, res, scores, r) %>% 
+  arrange(r) -> preds2
+preds2
+```
+
+
+
+
+```{r}
+# res_12x("2-1")
+preds2 %>% 
+  mutate(dist = stringdist(match, ptf_match, method = "lv")) %>% 
+  group_by(ptf_match) %>% 
+  filter(dist == min(dist)) %>% 
+  ungroup() %>% 
+  rowwise() %>% 
+  mutate(pred = ept_ptf(ppd, res, scores)) %>% 
+  mutate(prr = res_res(pred)) %>% 
+  mutate(pr = str_detect(res, prr)) %>% 
+  mutate(ps = !str_detect(scores, pred)) %>% 
+  select(match, ptf_match, pred, pr, ps) %>% 
+  View("predictions")
+```
+
+italy (not tested yet)
+
+```{r}
+cp_pts <- function(p1, p2, score) {
+  oo <- str_split_1(score, "-")
+  o1 <- as.numeric(oo[1])
+  o2 <- as.numeric(oo[2])
+  pr <- res(p1, p2)
+  or <- res(o1, o2)
+  pd <- p1-p2
+  od <- o1-o2
+  diff1 <- abs(p1-o1) + abs(p2-o2) + abs(pd-od)
+  diff2 <- abs(p1-o1) + abs(p2-o2)
+  case_when(
+    pr == or ~ max(20-diff1, 8),
+    TRUE     ~ max(8-diff2, 0) 
+  )
+}
+
+ept_cp <- function(p) {
+  crossing(pred1=0:6, pred2=0:6, p) %>% 
+    rowwise() %>% 
+    mutate(pt = cp_pts(pred1, pred2, score)) %>% # goal difference here too
+    group_by(pred1, pred2) %>% 
+    summarize(ept = sum(pt*p)) %>% 
+    arrange(desc(ept)) %>% 
+    ungroup() %>% 
+    slice(1) %>%
+    mutate(pred = str_c(pred1, "-", pred2)) %>% 
+    pull(pred)
+}
+
+```
+
+
+ppd has a score (text, separated by dash) and p
+
+```{r}
+preds1 %>% 
+  filter(str_detect(fname, "^ita_")) %>% 
+  rowwise() %>% 
+  mutate(pred = ept_cp(ppd)) %>% 
+  arrange(match) %>% 
+  select(match, pred) %>% View("italy_predictions")
+```
+
+
+
+these lines intentionally left blank
+
+
+non-existent code chunk to run up to
+
+```{r}
+stop("done")
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## old stuff below
 
 
 
@@ -94,24 +243,24 @@ stats0
 new games? 
 
 ```{r}
-stats0
-stats1
-stats1 %>% anti_join(stats0, by="game") -> new_games
-new_games
+# stats0
+# stats1
+# stats1 %>% anti_join(stats0, by="game") -> new_games
+new_games <- stats1 # for now
 ```
 
 ratings (copy for now)
 
 ```{r}
-england_post=read_ratings("england", 2022)
-england_champ_post=read_ratings("england_champ", 2022)
-france_post=read_ratings("france", 2022)
-germany_post=read_ratings("germany", 2022)
-greece_post=read_ratings("greece", 2022)
-italy_post=read_ratings("italy", 2022)
-scotland_post=read_ratings("scotland", 2022)
-spain_post=read_ratings("spain", 2022)
-sweden_post=read_ratings("sweden",2021)
+#england_post=read_ratings("england", 2026)
+england_champ_post=read_ratings("england_champ", "_2025-2026")
+france_post=read_ratings("france", 2026)
+germany_post=read_ratings("germany", 2026)
+greece_post=read_ratings("greece", 2026)
+italy_post=read_ratings("italy", 2026)
+scotland_post=read_ratings("scotland", 2026)
+spain_post=read_ratings("spain", 2026)
+sweden_post=read_ratings("sweden",2025)
 ```
 
 ```{r}

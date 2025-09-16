@@ -1,0 +1,68 @@
+use oddschecker odds, run dething and leagues_compare first
+
+```{r}
+oc <- read_csv("oc.csv")
+oc
+```
+
+```{r}
+ptf %>% mutate(r = row_number()) -> ptf
+ptf
+```
+
+```{r}
+oc %>% mutate(match = str_c(first, " v ", second)) %>% 
+  select(match, lambda1, lambda2) %>% 
+  mutate(which = amatch(match, ptf$game, method = "lcs", maxDist = 30)) %>% 
+  mutate(ptf_match = ptf$game[which]) %>% 
+  select(match, ptf_match, lambda1, lambda2) -> dd1
+dd1
+```
+
+make ppd from lambdas - this is where I omit draws if desired
+
+```{r}
+make_ppd_from_lambda <- function(l1, l2, no_draw = FALSE) {
+  crossing(s1 = 0:6, s2 = 0:6) %>% 
+    rowwise() %>% 
+    mutate(p = dpois(s1, l1) * dpois(s2, l2)) %>% 
+    arrange(desc(p)) %>% 
+    ungroup() -> x2
+  if (no_draw) {
+    x2 %>% 
+      filter(s1 != s2) %>% 
+      mutate(p = p / sum(p)) -> x3
+  } else {
+    x3 <- x2
+  }
+  x3 %>% 
+    unite(score, starts_with("s"), sep = "-") 
+}
+# make_ppd_from_lambda(2, 1.1, FALSE)
+```
+
+make ppd and join predictions from ptf. Here, decide on draws
+
+```{r}
+no_draw <- FALSE
+dd1 %>% 
+  rowwise() %>% 
+  mutate(ppd = list(make_ppd_from_lambda(lambda1, lambda2, no_draw))) %>% 
+  select(match, ptf_match, ppd) %>% 
+  left_join(ptf, join_by(ptf_match == game)) %>%
+  arrange(r) %>% 
+  select(match, ptf_match, ppd, res, scores) -> dd2
+dd2
+```
+
+```{r}
+dd2 %>% 
+  rowwise() %>% 
+  mutate(pred = ept_ptf(ppd, res, scores)) %>% 
+  mutate(prr = res_res(pred)) %>% 
+  mutate(pr = str_detect(res, prr)) %>% 
+  mutate(ps = !str_detect(scores, pred)) %>% 
+  select(match, ptf_match, pred, pr, ps) %>% View("predictions")
+
+```
+

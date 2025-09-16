@@ -1,53 +1,219 @@
-<<<<<<< HEAD
-17:00TV
-Atalanta
+17:45TV
+Athletic Bilbao
 
-Fiorentina
+Arsenal
 
-3/5
+4.6
 
-7/2
+3.6
 
-9/2
+1.91
 
 All Odds
+17:45TV
+PSV
 
+Union St Gilloise
+
+1.84
+
+4
+
+4.5
+
+All Odds
 20:00TV
+Benfica
+
+FK Qarabag
+
+1.22
+
+7
+
+17
+
+All Odds
+20:00TV
+Juventus
+
 Borussia Dortmund
 
+2.05
+
+3.6
+
+4
+
+All Odds
+20:00TV
 Real Madrid
 
-17/4
+Marseille
 
-13/4
+1.4
 
-4/6
+5.5
+
+8.5
+
+All Odds
+20:00TV
+Tottenham
+
+Villarreal
+
+1.95
+
+3.75
+
+4.2
+
+All Odds
+Wednesday 17th September 2025				
+17:45TV
+Olympiakos
+
+AEP Paphos
+
+1.44
+
+5.1
+
+9
+
+All Odds
+17:45TV
+Slavia Prague
+
+Bodo Glimt
+
+1.8
+
+4.2
+
+4.33
+
+All Odds
+20:00TV
+Ajax
+
+Inter Milan
+
+4.2
+
+4
+
+1.9
+
+All Odds
+20:00TV
+Bayern Munich
+
+Chelsea
+
+1.7
+
+4.4
+
+5.1
+
+All Odds
+20:00TV
+Liverpool
+
+Atletico Madrid
+
+1.6
+
+4.33
+
+5.7
+
+All Odds
+20:00TV
+PSG
+
+Atalanta
+
+1.5
+
+4.8
+
+7
+
+All Odds
+Thursday 18th September 2025				
+17:45TV
+Club Brugge
+
+Monaco
+
+2.75
+
+3.75
+
+2.5
+
+All Odds
+17:45TV
+FC Copenhagen
+
+Bayer Leverkusen
+
+3.4
+
+3.6
+
+2.22
+
+All Odds
+20:00TV
+Eintracht Frankfurt
+
+Galatasaray
+
+2.1
+
+4
+
+3.3
+
+All Odds
+20:00TV
+Man City
+
+Napoli
+
+1.7
+
+4.1
+
+5.5
+
+All Odds
+20:00TV
+Newcastle
+
+Barcelona
+
+3.2
+
+4
+
+2.25
+
+All Odds
+20:00TV
+Sporting Lisbon
+
+Kairat Almaty
+
+1.1
+
+12
+
+38
 
 All Odds
 
-
-=======
-19:45TV
-	
-
-Partick
-
-Raith Rovers
-	
-wdldwldwdw
-	
-
-6/5
-	
-
-5/2
-	
-
-<<<<<<< HEAD
-40/17
-	All Odds
-=======
-11/5
-	All Odds
->>>>>>> 089871daa2669abf4ceaff83726f3a2abb3aa2e0
->>>>>>> 10ee0affdeebfdf549c5415d6a49d8d5e1e4d3ef

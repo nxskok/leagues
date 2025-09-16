@@ -1,0 +1,116 @@
+game,res,league,howmany,scores
+Leicester v Birmingham,X,en2,40,1-1:2-1:1-2:2-0:1-0:2-2
+Middlesbrough v Sheff Utd,0,en2,41,2-1:2-0:1-1:1-0:1-2:3-0:3-1:0-1:2-2
+QPR v Charlton,X,en2,45,1-1:2-1:1-2:0-1:1-0:2-0:0-0
+Stoke v West Brom,X,en2,47,2-1:1-1:1-2:1-0:2-0:3-1:0-1
+Blackburn v Norwich,X,en2,37,2-1:1-1:1-0:1-2:2-2:1-3:2-0:0-2
+Bristol City v Hull,10,en2,38,2-0:2-1:1-0:1-1:3-1:0-1:1-2:3-0
+Ipswich v Derby,10,en2,39,2-0:2-1:3-0:1-1:1-0:3-1:1-2:2-2
+Millwall v Wrexham,X,en2,42,2-1:1-0:1-1:2-0:0-1:1-2:1-3:3-1
+Oxford v Coventry,21,en2,43,1-2:0-2:1-3:1-1:0-0:0-3:1-0:0-1:2-2
+Portsmouth v Preston,X,en2,44,1-1:2-1:1-0:0-0:1-2:0-1:2-0
+Sheff Wed v Swansea,X,en2,46,1-1:1-2:0-2:1-0:2-1:1-3:0-1:0-0:2-0:2-2
+Watford v Southampton,X,en2,48,1-2:1-1:0-1:2-1:0-2:2-2:1-0:1-3
+Chelsea v Fulham,10,en,23,2-0:2-1:3-1:3-0:1-0
+Man Utd v Burnley,10,en,26,2-0:2-1:3-0:1-0:3-1:1-1
+Sunderland v Brentford,X,en,28,1-1:2-1:1-2:1-0:2-2:0-1:2-0
+Tottenham v Bournemouth,10,en,29,2-1:2-0:3-1:2-2:3-0:1-1:1-0
+Wolves v Everton,2,en,30,1-1:1-2:0-1:0-2:1-0:2-1
+Leeds v Newcastle,2,en,24,1-2:1-1:0-2:1-3:2-1:0-1:0-3
+Brighton v Man City,21,en,22,1-2:1-3:0-2:2-2:1-1:0-3:2-1
+Nottm Forest v West Ham,10,en,27,2-0:2-1:3-0:3-1:1-0:1-1
+Liverpool v Arsenal,X,en,25,2-2:2-1:1-1:1-2:3-2
+Aston Villa v Crystal Palace,0,en,21,2-1:1-1:1-2:1-0:2-0:2-2:0-1
+Fulham v Crystal Palace,1,enf,123,2-1:1-2:1-1:2-0:3-1:0-1:1-0
+Brighton v Nottm Forest,X,enf,122,2-1:1-1:1-2:2-2:2-0:3-1:1-0:0-1
+Preston v Aston Villa,21,enf,124,0-2:1-2:1-3:0-3:0-1:1-1
+Bournemouth v Man City,1,enf,121,1-2:1-3:2-1:1-1:0-1:0-2:2-3:1-0
+Crystal Palace v Aston Villa,1,enf,125,1-2:2-1:0-2:1-1:1-3:2-2:2-3
+Nottm Forest v Man City,1,enf,126,1-2:2-1:1-3:0-1:0-2:1-1:1-0:2-2
+Crystal Palace v Man City,1,enf,127,1-2:2-1:0-2:1-3:1-0:0-3
+Arsenal v Real Madrid,X,ec,437,1-2:1-1:2-1:1-0:1-3:0-2:2-2
+Bayern Munich v Inter Milan,0,ec,434,2-1:2-0:1-1:1-0:3-1:2-2
+Barcelona v Dortmund,10,ec,435,2-0:3-1:2-1:3-0:1-0:4-1
+PSG v Aston Villa,10,ec,436,2-0:2-1:3-1:1-1:3-0:1-2:1-0
+Aston Villa v PSG,X,ec,440,1-2:1-1:2-1:2-2:2-0:1-3
+Dortmund v Barcelona,2,ec,439,1-2:1-1:2-1:2-2:1-3:0-2:1-0:2-3
+Inter Milan v Bayern Munich,X,ec,438,1-1:2-1:1-2:1-0:2-0:2-2:0-2:1-3
+Real Madrid v Arsenal,10,ec,441,2-1:3-1:2-0:1-1:3-0:4-0:1-0
+Arsenal v PSG,0,ec,442,2-1:1-1:2-2:3-1:2-0:1-2:1-0
+Barcelona v Inter Milan,10,ec,443,2-1:2-0:3-1:1-1:3-0:1-0:1-2:2-2
+Inter Milan v Barcelona,X,ec,445,2-1:1-2:1-1:2-2:1-0:0-1:2-3:2-0:1-3
+PSG v Arsenal,1,ec,444,2-1:2-0:1-1:3-1:1-2:1-0:2-2:1-3
+PSG v Inter Milan,1,ec,446,2-1:1-2:3-2:3-1:2-2:1-0:1-3:0-1:2-0:1-1
+Bodø/Glimt v Lazio,21,ee,460,1-2:1-1:0-1:2-1:0-2
+Lyon v Man Utd,X,ee,463,2-1:1-1:1-2:2-0:2-2:0-1:1-0
+Rangers v Athletic Club,X,ee,462,1-2:1-1:2-1:2-0:0-2:0-1:1-0:1-3:0-0
+Tottenham v Frankfurt,10,ee,461,2-1:2-0:1-1:1-2:3-1:1-0:2-2:3-2
+Athletic Club v Rangers,10,ee,466,2-1:2-0:1-1:1-0:3-1:3-0:1-2
+Frankfurt v Tottenham,X,ee,465,2-1:1-2:1-1:1-0:2-0:3-1:0-1:2-2
+Lazio v Bodø/Glimt,10,ee,464,2-0:2-1:3-1:3-0:1-1:1-0
+Man Utd v Lyon,10,ee,467,2-1:1-2:1-1:2-0:3-1:1-0:3-2:2-2
+Athletic Club v Man Utd,0,ee,469,2-1:1-1:1-0:2-0:2-2:3-1:1-2:0-1
+Tottenham v Bodø/Glimt,10,ee,468,2-0:2-1:3-1:1-0:1-1:3-0
+Bodø/Glimt v Tottenham,X,ee,470,1-2:2-1:1-1:2-2:2-0:1-0:0-1:0-2
+Man Utd v Athletic Club,0,ee,471,2-1:1-1:2-2:1-2:3-1:1-0:2-0
+Tottenham v Man Utd,1,ee,472,1-2:2-1:1-3:1-0:1-1:0-1:2-3:2-0:2-2:3-1
+Lens v Brest,10,fr,21,2-0:2-1:1-0:1-1:0-2:0-0:0-1:1-2:1-3:3-0:CorrectResultBonus(+2points)
+Lorient v Lille,X,fr,22,1-2:1-1:0-1:0-2:1-3:2-1:0-0:1-0:2-0:2-2:3-1::CorrectResultBonus(+2points)
+Nantes v Auxerre,X,fr,24,1-0:1-1:1-2:2-1:0-0:0-1:0-2:1-3:2-0:2-2:3-1:CorrectResultBonus(+2points)
+Toulouse v PSG,21,fr,27,0-2:1-3:0-3:1-2:0-1:0-4:0-0:0-5:1-1:2-2:3-1:CorrectResultBonus(+2points)
+Angers v Rennes,X,fr,19,1-1:1-0:0-0:0-1:1-2:2-2:0-2:2-0:2-1:3-1:CorrectResultBonus(+2points)
+Le Havre v Nice,21,fr,20,0-1:1-2:0-2:1-0:1-1:0-0:1-3:2-0:2-1::CorrectResultBonus(+2points)
+Monaco v Strasbourg,0,fr,23,2-1:1-0:1-1:2-0:3-1:0-1:0-0:0-2:1-3:2-2:3-0:CorrectResultBonus(+2points)
+Paris v Metz,X,fr,26,1-0:1-1:2-0:0-1:1-2:0-0:2-1:0-2:CorrectResultBonus(+2points)
+Lyon v Marseille,X,fr,25,2-1:1-1:1-0:1-2:2-0:2-3:3-2:0-0:0-2:2-2:3-0:CorrectResultBonus(+2points)
+Hamburg v St. Pauli,0,de,12,1-1:2-1:1-0:1-2:2-0:3-2:1-3:2-2
+Bremen v Leverkusen,2,de,17,1-2:1-1:1-3:0-1:1-0:0-2:2-3
+Hoffenheim v Frankfurt,X,de,13,1-2:1-1:2-1:0-2:0-1:2-2:0-0:1-0:1-3
+Leipzig v Heidenheim,10,de,15,2-0:1-0:2-1:3-1:3-0:0-1:1-1:1-3:0-0:0-2:2-2
+Stuttgart v M'gladbach,X,de,16,1-1:2-1:1-0:2-2:0-0:1-2:0-2:1-3:2-0:
+Augsburg v Bayern Munich,21,de,10,1-3:0-2:0-3:0-1:0-4:1-2:1-1:0-0:0-6:2-4
+Wolfsburg v Mainz 05,0,de,18,2-1:1-1:2-0:1-0:1-2:0-2:0-0:2-2:3-0:3-1:4-2:4-3
+Dortmund v Union Berlin,10,de,11,2-0:3-1:2-1:1-0:0-1:0-0:1-1:2-2:3-2:4-2
+Köln v Freiburg,X,de,14,1-1:1-2:1-0:0-1:2-2:0-0:2-1:0-2:2-0:3-0
+Volos v Olympiakos,21,gr,14,0-2:1-2:0-1:0-3:1-0:1-1:1-3:1-4:CorrectResultBonus(+2points)
+Panserraikos v OFI,X,gr,13,1-1:1-2:2-1:0-1:1-0:0-0:0-3:2-2:CorrectResultBonus(+2points)
+Aris v Panaitolikos,10,gr,9,2-1:1-0:2-0:0-1:1-1:3-0:3-2::CorrectResultBonus(+2points)
+Larissa v Kifisia,10,gr,10,2-1:1-0:2-0:1-1:1-2:0-1::CorrectResultBonus(+2points)
+AEK Athens v Asteras,10,gr,8,2-0:1-0:2-1:1-1:3-0:0-0:1-2:2-8:3-1::CorrectResultBonus(+2points)
+PAOK v Atromitos,X,gr,11,2-0:1-1:0-1:3-0:1-0:2-1:3-1:0-0:1-2::CorrectResultBonus(+2points)
+Panathinaikos v Levadiakos,10,gr,12,2-0:1-0:3-0:1-1:2-1:0-1:1-2:2-2:3-1::CorrectResultBonus(+2points)
+Cremonese v Sassuolo,X,it,392,1-1:2-1:2-0:0-1:1-2:1-0:2-2:0-0:0-2:2-3:3-1:CorrectResultBonus(+2points)
+Lecce v AC Milan,21,it,396,1-2:0-2:0-1:1-1:0-3:1-0:1-3:2-3:2-4:13-0:CorrectResultBonus(+2points)
+Bologna v Como,0,it,391,2-1:1-0:1-1:0-0:0-1:2-2:0-2:1-2:2-0:3-0:3-1:3-2:4-1:CorrectResultBonus(+2points)
+Parma v Atalanta,2,it,398,1-1:1-2:0-1:0-2:1-3:2-1:2-3:0-0:0-3:1-0:2-2:CorrectResultBonus(+2points)
+Napoli v Cagliari,10,it,397,2-0:3-0:1-0:3-1:1-1:2-1:3-2:4-1::CorrectResultBonus(+2points)
+Pisa v Roma,21,it,399,1-2:0-2:0-1:0-3:1-1:1-3:2-1:2-2:CorrectResultBonus(+2points)
+Genoa v Juventus,21,it,393,1-2:1-1:0-2:1-3:0-1:1-0:0-3:1-5:2-1:CorrectResultBonus(+2points)
+Torino v Fiorentina,X,it,400,1-1:0-1:2-1:1-2:2-2:0-0:1-0:1-3:2-0:2-4:CorrectResultBonus(+2points)
+Inter Milan v Udinese,10,it,394,2-0:1-0:3-0:3-1:2-1:1-1:1-2:3-2:4-1::CorrectResultBonus(+2points)
+Lazio v Verona,10,it,395,2-0:2-1:1-0:3-1:0-1:2-2:3-0:0-0:1-1:3-3:4-1:CorrectResultBonus(+2points)
+Livingston v Hearts,21,sc,22,1-2:0-2:1-1:1-3:0-1:1-0
+Motherwell v Kilmarnock,0,sc,23,2-1:1-1:1-0:2-0:3-1:0-1
+Rangers v Celtic,2,sc,24,1-2:1-1:1-3:0-2:2-1:1-0:2-2:0-3
+Dundee v Dundee Utd,2,sc,20,1-1:1-2:2-1:0-1:2-2:1-0
+Aberdeen v Falkirk,10,sc,19,2-0:2-1:1-1:1-0:3-0
+Hibernian v St. Mirren,10,sc,21,2-1:2-0:1-1:1-0:1-2:3-1
+Betis v Alavés,10,es,16,2-1:1-0:2-0:1-1:1-2
+Mallorca v Celta Vigo,X,es,14,1-1:1-2:1-0:2-1:0-1
+Atlético v Elche,10,es,12,2-0:3-0:1-0:3-1
+Levante v Barcelona,21,es,13,1-3:0-2:0-3:1-2:0-4:0-1
+Osasuna v Valencia,X,es,15,1-1:1-2:0-1:1-0:2-1:0-0:0-2
+Real Sociedad v Espanyol,10,es,18,2-1:2-0:1-0:1-1:0-0:0-1
+Villarreal v Girona,10,es,20,2-0:2-1:1-0:1-1:3-1:3-0
+Oviedo v Real Madrid,21,es,17,0-2:0-3:1-3:1-2:0-1:0-4
+Athletic v Rayo,10,es,11,2-0:2-1:1-0:1-1:3-1
+Sevilla v Getafe,0,es,19,2-1:1-1:1-0:2-0:0-1:1-2:3-1
+Celta Vigo v Betis,X,es,53,1-1:2-1:1-0:1-2:0-1:0-2:2-0
+Brommapojkarna v Elfsborg,1,se,162,1-2:0-2:1-0:1-1:1-3:0-1:0-3:2-0:2-1:2-2:2-3::CorrectResultBonus(+2points)
+IFK Göteborg v Värnamo,X,se,165,2-0:1-1:2-1:3-1:0-0:0-1:1-0:3-0:1-2:1-3:2-2:2-3::CorrectResultBonus(+2points)
+Mjällby v Halmstad,10,se,167,1-0:1-1:2-1:3-0:2-0:0-1:1-2:1-3:2-2:2-3:3-1:3-2:4-0:4-1::CorrectResultBonus(+2points)
+AIK v Sirius,1,se,161,1-2:2-0:2-1:0-1:1-1:0-0:1-0:3-0:3-2:CorrectResultBonus(+2points)
+Malmö v Degerfors,10,se,166,1-0:3-0:2-0:1-2:3-1:4-0:4-1:1-1:2-1:5-0::CorrectResultBonus(+2points)
+Norrköping v Djurgården,X,se,168,1-2:0-1:1-1:2-1:0-2:2-0:2-2:1-0:3-3:CorrectResultBonus(+2points)
+GAIS v Häcken,X,se,163,1-0:1-1:0-0:1-2:0-2:1-3:2-0:2-1:2-2:2-3:2-5:3-0::CorrectResultBonus(+2points)
+Hammarby v Öster,1,se,164,2-0:3-0:1-0:0-1:3-1:0-0:1-1:1-2:2-1:2-3:3-8:CorrectResultBonus(+2points)
