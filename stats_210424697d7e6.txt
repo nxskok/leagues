@@ -1,0 +1,139 @@
+game,res,league,howmany,scores
+Swansea v Wrexham,X,en2,263,1-1:2-1:2-0:1-0:1-2:2-2:0-0:0-1:1-3
+Blackburn v Millwall,X,en2,253,1-1:2-1:1-2:0-1:2-0:2-2:0-0:1-0:0-2:2-3:3-0
+Preston v Norwich,X,en2,259,2-0:2-1:1-1:1-0:1-2:0-0:0-1:2-2:1-3:3-1
+Southampton v Coventry,X,en2,262,1-1:1-2:2-2:2-1:1-3:0-1:1-0:2-0:2-3
+Bristol City v Middlesbrough,X,en2,254,1-1:2-1:1-2:0-1:1-3:2-2:0-0:0-2:2-0:1-0:3-0
+Charlton v Oxford,X,en2,255,1-0:2-0:1-1:2-1:0-1:1-2:2-2:0-0:3-0:3-1:3-2
+Derby v Portsmouth,X,en2,256,2-1:2-0:1-0:1-1:0-1:1-2:2-2:3-0:0-0:1-3
+Hull v West Brom,X,en2,257,1-1:2-1:1-2:0-1:1-0:2-0:2-2:1-3:3-1
+Ipswich v Sheff Wed,10,en2,258,2-0:3-0:4-0:1-0:2-1:1-1:1-2:5-1:0-0:3-2:3-1:2-2:0-1
+QPR v Leicester,X,en2,260,1-2:1-1:2-1:0-1:2-2:2-0:2-3:1-0:1-3:0-2
+Sheff Utd v Birmingham,X,en2,261,2-1:1-0:1-1:0-1:2-0:1-2:2-2:1-3:3-0:3-1
+Watford v Stoke,X,en2,264,2-1:1-2:1-1:2-2:0-1:1-0:1-3:2-0:3-1:3-0
+Newcastle v Chelsea,X,en,168,2-1:1-2:1-1:2-2:1-0
+Bournemouth v Burnley,10,en,161,2-0:2-1:1-0:3-1:1-1:3-0
+Brighton v Sunderland,0,en,163,2-1:1-1:2-0:1-0:1-2:2-2
+Man City v West Ham,10,en,167,3-0:3-1:2-0:4-0:2-1:4-1
+Wolves v Brentford,2,en,170,1-1:1-2:0-2:2-1:0-1:1-0:1-3
+Spurs v Liverpool,2,en,169,1-2:1-3:1-1:2-2:2-1:0-2
+Everton v Arsenal,2,en,164,1-2:0-2:1-3:1-1:0-1:2-1:2-2
+Leeds v Crystal Palace,X,en,166,1-1:1-2:2-1:2-2:1-0:0-2:0-1
+Aston Villa v Man Utd,0,en,162,2-1:2-0:3-1:1-1:2-2:1-2:1-0
+Fulham v Nottm Forest,X,en,165,2-1:1-1:1-0:1-2:2-2:2-0
+Wrexham v Nottm Forest,1,enf,92,1-2:0-2:1-1:1-3:2-0:2-1:0-1:1-0:2-3
+Macclesfield v Crystal Palace,21,enf,75,0-2:1-2:0-3:0-4:1-3:0-1:1-0
+Boreham Wood v Burton Albion,X,enf,61,1-2:1-1:2-1:1-0:0-2:0-1:1-3:2-2:3-1
+Bristol City v Watford,1,enf,62,2-1:1-2:1-1:1-0:2-0:0-1:0-2:1-3
+Burnley v Millwall,10,enf,63,2-1:2-0:3-1:1-0:1-1:0-1:1-2
+Cambridge Utd v Birmingham,21,enf,64,0-2:1-2:0-3:1-3:0-1:2-1
+Cheltenham v Leicester,21,enf,66,1-2:0-2:0-3:1-3:0-1:1-1:2-1
+Doncaster v Southampton,21,enf,68,0-2:1-2:0-3:1-3:0-1:1-1:1-4:2-1
+Everton v Sunderland,10,enf,69,2-1:1-0:2-0:1-1:1-2:2-2:3-1:0-1
+Fulham v Middlesbrough,10,enf,70,2-1:2-0:0-1:1-1:3-1:1-0:1-2:2-2
+Grimsby v Weston-s-Mare,10,enf,71,1-0:3-0:2-0:2-1:3-1:0-1:1-1:1-2:4-0
+Hull v Blackburn,1,enf,72,1-2:2-1:1-0:1-1:1-3:2-0:3-1
+Ipswich v Blackpool,10,enf,73,2-0:2-1:3-0:3-1:1-0:1-1:1-2
+Man City v Exeter,10,enf,76,3-0:5-0:4-0:6-0:2-0:4-1:7-0:0-1:3-1
+MK Dons v Oxford,X,enf,78,1-2:1-1:1-0:2-1:0-1:2-2:3-1
+Newcastle v Bournemouth,10,enf,79,2-1:2-0:3-1:1-0:1-1:3-0:2-2:3-2
+Norwich v Walsall,10,enf,80,2-1:2-0:1-1:1-0:1-2:0-1:3-1:2-2:3-0
+Port Vale v Fleetwood,1,enf,81,2-1:2-0:1-2:0-1:1-0:1-1:3-2
+Preston v Wigan,10,enf,83,2-0:2-1:3-1:1-0:1-1:1-2:2-3
+Salford v Swindon,X,enf,84,1-2:2-1:1-0:2-2:1-1:0-2:1-3
+Sheff Utd v Mansfield Town,10,enf,85,2-0:3-0:2-1:1-0:3-1:4-0
+Sheff Wed v Brentford,21,enf,86,0-2:1-2:1-3:2-3:0-1:0-3:1-1:2-2
+Stoke v Coventry,X,enf,87,1-2:1-1:2-1:0-2:2-0:0-1:1-3:2-2
+Swansea v West Brom,X,enf,88,2-1:1-2:1-1:1-0:2-0:2-2
+West Ham v QPR,10,enf,90,2-1:2-0:3-1:0-1:1-0:1-1:1-2:3-0:3-2
+Wolves v Shrewsbury,10,enf,91,2-0:2-1:1-0:3-0:3-1:0-1:1-2
+Spurs v Aston Villa,1,enf,89,1-2:2-1:1-3:1-1:0-2:2-2:1-0:2-3
+Charlton v Chelsea,21,enf,65,0-2:0-3:1-3:1-2:0-4:1-4
+Derby v Leeds,1,enf,67,1-2:0-2:1-3:2-1:0-1:1-1:1-4:1-0
+Portsmouth v Arsenal,21,enf,82,0-2:0-3:0-4:1-2:1-3
+Man Utd v Brighton,X,enf,77,2-1:1-2:1-1:2-0:2-2:1-3
+Liverpool v Barnsley,10,enf,74,3-0:2-0:4-0:2-1:4-1:3-1:0-1
+Kairat v Club Brugge,2,ec,109,0-2:1-2:1-1:0-1:1-3:0-3:0-0:1-0
+Bodø/Glimt v Man City,21,ec,110,0-2:0-3:1-3:1-2:1-1:1-5:2-4:0-1:0-5:1-4:2-3:2-5
+Copenhagen v Napoli,2,ec,112,1-2:1-1:0-2:1-3:0-1:2-1:0-0:0-3:2-0:2-2:3-2
+Inter Milan v Arsenal,X,ec,111,1-1:1-2:2-1:0-1:1-3:2-2:0-2:1-0:0-0:2-0:2-3:3-1
+Olympiakos v Leverkusen,X,ec,113,1-1:2-1:0-1:2-2:0-2:1-2:1-0:0-0:1-4:2-0:3-2
+Real Madrid v Monaco,10,ec,114,2-1:3-1:3-0:2-0:1-1:1-0:2-2:3-2:4-0
+Sporting v Paris SG,2,ec,115,1-2:0-2:1-3:0-1:1-1:2-2:2-3:0-3:1-4
+Spurs v Dortmund,0,ec,116,2-1:2-2:1-1:1-2:3-2:1-0:2-0:3-1:0-2:2-12:3-3:4-1
+Villarreal v Ajax,0,ec,117,2-0:1-1:2-1:1-0:3-1:2-2:0-0:1-2
+Galatasaray v Atlético,2,ec,118,1-1:0-1:1-2:2-2:2-3:2-1:0-2:0-3:1-3:1-0:2-0:3-1
+Qarabağ v Frankfurt,2,ec,119,1-2:1-1:2-2:0-2:1-3:0-1:0-0:0-3:1-0:1-4:2-1
+Atalanta v Athletic,0,ec,120,1-1:2-0:2-1:1-0:1-2:2-2:0-1:1-3:3-0
+Bayern Munich v R. Union SG,10,ec,121,3-0:3-1:2-0:4-0:6-0:4-1:1-1:5-0
+Chelsea v Pafos,10,ec,122,3-0:4-0:2-0:2-1:1-0:1-1:3-1:4-1:5-0:5-1:8-0
+Juventus v Benfica,0,ec,123,1-1:2-1:2-0:1-2:1-0:0-0:0-1:2-2:2-3:3-0
+Marseille v Liverpool,2,ec,125,1-2:1-1:0-2:1-3:2-1:2-2:0-1:0-4:2-0:0-3:2-3
+Newcastle v PSV,10,ec,124,2-1:2-0:3-1:1-1:1-3:0-2:1-0:2-2:2-5:3-0:4-1
+Slavia Prague v Barcelona,21,ec,126,0-3:1-3:0-2:1-2:0-4:1-4:0-5:0-6:1-0:1-1:1-5:1-6:2-2
+Bologna v Celtic,0,ee,109,2-0:2-1:1-1:0-2:1-0:1-2:4-0
+Brann v Midtjylland,2,ee,110,1-2:1-1:2-1:2-2:0-1:0-2:0-3
+Fenerbahçe v Aston Villa,X,ee,111,1-2:1-1:2-2:1-0:2-0:2-1
+Feyenoord v Sturm,10,ee,112,2-0:2-1:3-1:0-1:1-1
+Freiburg v Maccabi TA,10,ee,113,2-0:2-1:3-0:0-1:1-1:1-2:2-2:3-1
+Malmö v Red Star,X,ee,114,1-1:1-0:1-2:2-1:0-1:2-2
+PAOK v Betis,2,ee,115,1-2:1-1:0-2:2-2:0-1:1-0:3-2
+Plzeň v Porto,21,ee,116,1-2:1-3:0-1:0-3:1-1:2-2
+Young Boys v Lyon,X,ee,117,1-1:1-2:0-1:2-1:0-2:1-3:2-2:3-1
+Braga v Nottm Forest,X,ee,125,1-2:1-1:2-0:2-1:1-3:2-2:3-1
+Celta Vigo v Lille,X,ee,118,2-1:1-1:1-2:2-0:1-0:2-2:2-3
+Dinamo Zagreb v FCSB,0,ee,119,2-1:2-0:1-1:2-2:0-1:1-0:1-2
+Ferencváros v Panathinaikos,X,ee,120,1-1:2-1:2-2:1-2:0-1:0-2:2-0:3-0
+Nice v Go Ahead,10,ee,121,2-0:2-1:3-1:1-0:1-1:1-2:3-0:4-0
+Rangers v Ludogorets,0,ee,122,1-1:2-1:0-0:1-0:1-2:2-0:2-2:2-3:3-0
+RB Salzburg v Basel,0,ee,123,2-2:1-1:2-1:1-0:0-1:1-2
+Roma v Stuttgart,10,ee,124,1-0:3-1:2-1:1-1:2-0:0-1:1-2
+Utrecht v Genk,X,ee,126,1-1:1-0:1-2:2-1:2-2:2-3
+Toulouse v Lens,X,fr,153,1-2:0-0:0-2:1-1:1-0:1-3:3-0
+Monaco v Lyon,1,fr,149,2-1:0-1:1-0:0-0:0-2:0-3:3-0
+Nice v Strasbourg,X,fr,150,0-1:0-2:2-0:0-0:1-0:1-1:1-2:3-0
+Lille v Rennes,X,fr,147,2-1:0-0:0-1:1-0:1-1:2-0:3-0:3-1
+Marseille v Nantes,10,fr,151,1-0:2-0:3-0:0-0:1-2:3-1
+Brest v Auxerre,1,fr,145,2-1:1-0:2-0:0-0:0-1:0-2:3-0
+Le Havre v Angers,X,fr,146,1-0:1-1:1-2:3-0:0-0:0-1:0-2
+Lorient v Metz,X,fr,148,2-0:1-0:0-0:0-1:2-1:3-0
+Paris SG v Paris FC,X,fr,152,3-0:0-0:0-1:1-0:3-1:5-0
+Dortmund v M'gladbach,10,de,128,2-0:2-1:1-0:3-1:3-2:0-0:0-1:1-1:1-2:2-2:3-0:CorrectResultBonus(+2points)
+Augsburg v Bremen,X,de,127,1-1:2-1:0-1:1-0:1-2:0-2:2-0:1-3:2-2:3-0:3-1:3-2:3-3::CorrectResultBonus(+2points)
+Hamburg v Frankfurt,1,de,129,1-2:0-2:1-1:1-3:2-3:0-1:1-0:2-1:2-2:0-3:2-0:3-0:3-2:CorrectResultBonus(+2points)
+Köln v Union Berlin,X,de,131,2-1:1-1:0-0:1-0:1-2:0-1:0-2:1-3:2-0:2-2:2-3:3-0:3-1:CorrectResultBonus(+2points)
+Stuttgart v Hoffenheim,X,de,134,2-1:1-0:2-0:1-1:1-2:1-3:2-2:3-1:3-2:0-0:0-1:0-2:3-0::CorrectResultBonus(+2points)
+Wolfsburg v Freiburg,X,de,135,1-1:2-1:1-0:2-2:3-1:0-1:1-2:1-3:2-0:0-2:2-3:3-0:3-4::CorrectResultBonus(+2points)
+Leipzig v Leverkusen,X,de,133,2-1:1-1:3-2:0-1:1-0:1-2:2-0:2-2:0-2:1-3:3-0:3-1::CorrectResultBonus(+2points)
+Mainz 05 v St. Pauli,X,de,132,1-2:1-0:1-1:0-2:2-0:2-1:2-2:3-1:0-1:1-3:3-0:4-1::CorrectResultBonus(+2points)
+Heidenheim v Bayern Munich,21,de,130,0-3:0-1:1-3:0-2:0-4:0-5:1-1:1-2:0-0:1-4:1-5:2-0:2-1:2-2:2-3:2-4:3-0:CorrectResultBonus(+2points)
+Asteras v Aris,X,gr,100,1-1:1-2:0-0:1-0:0-2:2-1:2-2:0-1:2-0:2-3:3-1:3-2:CorrectResultBonus(+2points)
+Volos v Panaitolikos,X,gr,105,2-0:1-0:1-1:0-1:2-1:0-2:1-2:2-2:0-0:3-2:CorrectResultBonus(+2points)
+Olympiakos v Kifisia,10,gr,102,2-0:1-0:3-0:1-1:2-1:3-1:4-0:4-1:0-0:0-1:0-2:1-2:2-2:3-2::CorrectResultBonus(+2points)
+Larissa v Atromitos,X,gr,101,1-1:0-1:1-0:2-0:1-2:1-3:0-0:0-2:2-1:2-2:3-1:3-2:CorrectResultBonus(+2points)
+PAOK v Panathinaikos,X,gr,103,2-0:2-1:1-1:2-2:0-0:0-1:1-0:1-3:3-2:0-2:1-2:2-3:3-1::CorrectResultBonus(+2points)
+AEK Athens v OFI,10,gr,99,2-0:1-0:2-1:3-0:0-1:1-1:3-1:0-0:0-2:1-2:1-3:2-2:3-2:4-1:4-2::CorrectResultBonus(+2points)
+Panserraikos v Levadiakos,X,gr,104,1-1:0-2:0-1:1-2:1-3:0-3:1-0:2-1:0-0:0-4:2-0:2-2:2-3:3-2:CorrectResultBonus(+2points)
+Lazio v Cremonese,1,it,538,1-0:2-0:2-1:0-0:0-1:1-2:3-0:0-2:1-1:1-3:2-2:3-1:3-2
+Juventus v Roma,X,it,537,2-1:0-1:1-0:2-2:1-1:0-0:0-2:1-2:1-3:2-0:3-2
+Cagliari v Pisa,X,it,531,1-0:2-1:2-0:1-1:0-1:1-3:0-0:0-2:1-2:2-2:3-0:3-1:3-2
+Sassuolo v Torino,1,it,540,2-1:1-0:0-1:2-0:0-0:1-2:2-2:0-2:1-3:2-3:3-2:4-0
+Fiorentina v Udinese,X,it,533,1-0:2-1:1-1:1-2:2-0:0-0:3-2:0-1:0-2:0-3:1-3:2-2
+Genoa v Atalanta,X,it,534,1-2:0-1:0-2:2-1:0-0:2-2:0-3:1-1:1-3:2-0:3-2
+Dundee Utd v Motherwell,X,sc,98,1-2:1-1:2-1:2-2:0-2:1-0
+Livingston v Dundee,X,sc,101,1-1:1-0:2-1:1-2:2-0:0-0:0-1:2-2
+Falkirk v Hearts,2,sc,116,1-2:0-2:1-1:1-3:0-1
+Aberdeen v Kilmarnock,10,sc,97,2-1:2-0:1-0:1-1
+Rangers v Hibernian,0,sc,102,2-1:1-1:2-0:2-2:3-1:1-2:1-0
+Dundee Utd v Celtic,21,sc,61,1-2:0-2:1-3:0-1:0-3:1-1:2-2
+Valencia v Mallorca,0,es,169,1-0:2-1:2-0:0-0:0-1:2-2:0-2:1-1:1-2:3-0:3-1
+Oviedo v Celta Vigo,1,es,168,0-1:0-2:1-2:1-3:1-0:1-1:2-0:2-1:0-0:0-3:3-0
+Levante v Real Sociedad,X,es,164,1-2:0-1:1-1:0-2:1-0:2-0:2-1:2-2:0-0:0-3:1-4:3-0
+Osasuna v Alavés,1,es,165,0-1:1-0:2-0:2-1:1-1:3-2:1-2:0-0:0-2:3-0
+Real Madrid v Sevilla,10,es,167,2-0:3-0:0-0:2-1:3-1:0-1:0-2:1-0:1-2:3-2:4-0:4-2
+Girona v Atlético,1,es,163,0-1:0-2:1-2:2-1:1-0:2-3:0-0:1-3:2-0:2-2:3-0
+Villarreal v Barcelona,21,es,170,1-2:1-3:0-1:0-2:1-1:2-1:0-3:1-4:2-0:2-2:2-3:3-0
+Elche v Rayo,X,es,162,1-0:1-1:0-1:2-0:2-1:0-0:1-2:1-3:0-2:2-2:3-0
+Betis v Getafe,X,es,166,2-1:1-0:0-1:1-1:2-0:0-0:3-1:0-2:1-2:1-3:3-0:3-3:4-1
+Athletic v Espanyol,X,es,161,2-0:2-1:1-1:1-0:3-0:0-1:1-2:3-1:0-0:0-2:1-3
+Norrköping v Örgryte,0,se,242,2-1:2-0:1-1:1-0:1-2:2-2:3-1:0-1:1-3:3-0

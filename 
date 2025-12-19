@@ -1,0 +1,118 @@
+<session> https://www.predictthefootball.com/profile/index
+  Status: 200
+  Type:   text/html; charset=UTF-8
+  Size:   34158
+[1] "./stats_2317a905d960.txt"
+[1] "https://championship.predictthefootball.com"
+[1] "https://premierleague.predictthefootball.com"
+[1] "https://facup.predictthefootball.com/"
+[1] "https://championsleague.predictthefootball.com"
+[1] "https://europaleague.predictthefootball.com"
+[1] "https://ligue1.predictthefootball.com"
+[1] "https://bundesliga.predictthefootball.com"
+[1] "https://superleague.predictthefootball.com"
+[1] "https://seriea.predictthefootball.com"
+[1] "https://scottish-premier.predictthefootball.com"
+[1] "https://laliga.predictthefootball.com"
+[1] "https://allsvenskan.predictthefootball.com"
+[1] "Got forms"
+[1] "Got ptf"
+[1] "Made predictions"
+
+
+|match                                  |ptf_match                   |pred |pr    |ps    |
+|:--------------------------------------|:---------------------------|:----|:-----|:-----|
+|Hull City v Middlesbrough FC           |Hull v Middlesbrough        |2-0  |FALSE |TRUE  |
+|Charlton Athletic v Portsmouth FC      |Charlton v Portsmouth       |0-1  |TRUE  |FALSE |
+|Derby County v Leicester City          |Derby v Leicester           |1-0  |FALSE |FALSE |
+|Watford FC v Norwich City              |Watford v Norwich           |0-0  |TRUE  |TRUE  |
+|Blackburn Rovers v Oxford United       |Blackburn v Sheff Wed       |0-1  |TRUE  |FALSE |
+|Bristol City v Millwall FC             |Bristol City v Millwall     |1-0  |FALSE |FALSE |
+|Ipswich Town v Coventry City           |Ipswich v Coventry          |1-2  |FALSE |FALSE |
+|Preston North End v Wrexham AFC        |Preston v Wrexham           |0-0  |FALSE |TRUE  |
+|Sheffield United v Stoke City          |Sheff Utd v Stoke           |0-1  |FALSE |FALSE |
+|Southampton FC v Birmingham City       |Southampton v Birmingham    |0-1  |TRUE  |FALSE |
+|Swansea City v Oxford United           |Swansea v Oxford            |0-1  |TRUE  |FALSE |
+|AFC Bournemouth v Everton FC           |Bournemouth v Everton       |0-2  |TRUE  |TRUE  |
+|Fulham FC v Manchester City            |Fulham v Man City           |1-0  |TRUE  |TRUE  |
+|Newcastle United v Burnley FC          |Newcastle v Spurs           |0-0  |TRUE  |TRUE  |
+|Arsenal FC v Brentford FC              |Arsenal v Brentford         |2-0  |FALSE |FALSE |
+|Brighton & Hove Albion v Aston Villa   |Brighton v Aston Villa      |0-1  |FALSE |TRUE  |
+|Burnley FC v Crystal Palace            |Burnley v Crystal Palace    |2-0  |TRUE  |TRUE  |
+|Everton FC v Nottingham Forest         |Wolves v Nottm Forest       |2-0  |TRUE  |TRUE  |
+|Leeds United v Chelsea FC              |Leeds v Chelsea             |0-0  |TRUE  |TRUE  |
+|Liverpool FC v Sunderland AFC          |Liverpool v Sunderland      |0-1  |TRUE  |TRUE  |
+|Manchester United v West Ham United    |Man Utd v West Ham          |4-1  |FALSE |TRUE  |
+|FK Kairat v Olympiacos FC              |Kairat v Olympiakos         |2-0  |TRUE  |TRUE  |
+|Bayern Munich v Sporting CP            |Bayern Munich v Sporting    |1-0  |FALSE |TRUE  |
+|Atalanta v Chelsea FC                  |Atalanta v Chelsea          |0-1  |FALSE |TRUE  |
+|FC Barcelona v Eintracht Frankfurt     |Barcelona v Frankfurt       |5-0  |FALSE |TRUE  |
+|Inter v Liverpool FC                   |Inter Milan v Liverpool     |3-0  |FALSE |TRUE  |
+|AS Monaco v Galatasaray                |Monaco v Galatasaray        |1-0  |FALSE |FALSE |
+|PSV Eindhoven v Atlético Madrid        |PSV v Atlético              |2-0  |FALSE |TRUE  |
+|Tottenham Hotspur v Slavia Praha       |Spurs v Slavia Prague       |1-0  |FALSE |TRUE  |
+|Villarreal CF v Getafe CF              |Villarreal v Copenhagen     |1-0  |FALSE |FALSE |
+|Hibernian FC v Falkirk FC              |Benfica v Napoli            |3-0  |FALSE |TRUE  |
+|Real Madrid v Celta de Vigo            |Real Madrid v Man City      |1-0  |FALSE |TRUE  |
+|Elche CF v Girona FC                   |Nice v Braga                |1-0  |FALSE |FALSE |
+|Real Oviedo v RCD Mallorca             |Celtic v Roma               |0-0  |FALSE |TRUE  |
+|CD Alavés v Real Sociedad              |Celtic v Roma               |0-0  |FALSE |TRUE  |
+|Stade Brestois 29 v AS Monaco          |Brest v Monaco              |3-2  |FALSE |TRUE  |
+|Lille OSC v Olympique de Marseille     |Lille v Marseille           |2-1  |FALSE |FALSE |
+|FC Nantes v RC Lens                    |Nantes v Lens               |0-1  |FALSE |FALSE |
+|Toulouse FC v RC Strasbourg            |Toulouse v Strasbourg       |1-0  |FALSE |FALSE |
+|Paris Saint-Germain v Stade Rennais    |Paris SG v Rennes           |1-0  |FALSE |FALSE |
+|OGC Nice v Angers SCO                  |Nice v Angers               |1-0  |FALSE |FALSE |
+|AJ Auxerre v FC Metz                   |Auxerre v Metz              |0-1  |TRUE  |FALSE |
+|Havre AC v Paris FC                    |Le Havre v Paris FC         |1-0  |FALSE |FALSE |
+|FC Lorient v Olympique Lyonnais        |Lorient v Lyon              |0-1  |FALSE |FALSE |
+|1. FSV Mainz 05 v Bor. Mönchengladbach |Mainz 05 v M'gladbach       |0-0  |FALSE |TRUE  |
+|FC Augsburg v Bayer Leverkusen         |Augsburg v Leverkusen       |1-0  |TRUE  |TRUE  |
+|1. FC Heidenheim 1846 v SC Freiburg    |Heidenheim v Freiburg       |0-1  |FALSE |FALSE |
+|1. FC Köln v FC St. Pauli              |Köln v St. Pauli            |3-1  |FALSE |TRUE  |
+|VfB Stuttgart v Bayern Munich          |Stuttgart v Bayern Munich   |0-2  |FALSE |FALSE |
+|VfL Wolfsburg v 1. FC Union Berlin     |Wolfsburg v Union Berlin    |1-0  |FALSE |FALSE |
+|RB Leipzig v Eintracht Frankfurt       |Leipzig v Frankfurt         |1-1  |TRUE  |FALSE |
+|Hamburger SV v Werder Bremen           |Hamburg v Bremen            |1-0  |FALSE |FALSE |
+|Borussia Dortmund v 1899 Hoffenheim    |Dortmund v Hoffenheim       |1-1  |TRUE  |FALSE |
+|Olympiacos FC v OFI Heraklion          |Olympiakos v OFI            |4-0  |FALSE |TRUE  |
+|Volos NFC v AE Kifisias                |Volos v Kifisia             |1-0  |FALSE |FALSE |
+|Asteras Tripolis v Levadiakos          |Asteras v Levadiakos        |1-3  |FALSE |TRUE  |
+|AE Lárissa v Panathinaikos A.O.        |Larissa v Panathinaikos     |1-0  |TRUE  |FALSE |
+|PAOK Saloniki v Aris Saloniki          |PAOK v Aris                 |1-0  |FALSE |FALSE |
+|AEK Athen v Atromitos                  |AEK Athens v Atromitos      |1-0  |FALSE |FALSE |
+|Panserraikos v Panetolikos             |Panserraikos v Panaitolikos |0-1  |FALSE |FALSE |
+|Sassuolo Calcio v ACF Fiorentina       |Sassuolo v Fiorentina       |1-0  |FALSE |FALSE |
+|Inter v Como 1907                      |Inter Milan v Como          |1-2  |TRUE  |TRUE  |
+|Hellas Verona v Atalanta               |Verona v Atalanta           |0-1  |FALSE |FALSE |
+|US Cremonese v US Lecce                |Cremonese v Lecce           |1-2  |TRUE  |TRUE  |
+|Cagliari Calcio v AS Roma              |Cagliari v Roma             |1-0  |TRUE  |FALSE |
+|Lazio Roma v Bologna FC                |Lazio v Bologna             |0-1  |FALSE |FALSE |
+|SSC Napoli v Juventus                  |Napoli v Juventus           |0-1  |TRUE  |FALSE |
+|Pisa SC v Parma Calcio 1913            |Pisa v Parma                |1-0  |FALSE |FALSE |
+|Udinese Calcio v Genoa CFC             |Udinese v Genoa             |0-1  |TRUE  |TRUE  |
+|Torino FC v AC Milan                   |Torino v AC Milan           |0-3  |FALSE |TRUE  |
+|Aberdeen FC v St. Mirren FC            |Aberdeen v St. Mirren       |0-0  |TRUE  |TRUE  |
+|Celtic FC v Dundee FC                  |Celtic v Dundee             |1-0  |FALSE |TRUE  |
+|Dundee United v Rangers FC             |Dundee Utd v Rangers        |2-0  |TRUE  |TRUE  |
+|Falkirk FC v Motherwell FC             |Falkirk v Motherwell        |0-2  |FALSE |TRUE  |
+|Heart of Midlothian v Kilmarnock FC    |Hearts v Kilmarnock         |4-0  |FALSE |TRUE  |
+|RCD Espanyol v Rayo Vallecano          |Rayo v Valencia             |0-0  |FALSE |TRUE  |
+|FC Barcelona v Atlético Madrid         |Barcelona v Atlético        |1-2  |TRUE  |TRUE  |
+|Athletic Club v Real Madrid            |Athletic v Real Madrid      |1-0  |TRUE  |FALSE |
+[1] "Matched up"
+[1] "Doing Italy preds"
+
+
+|match                            |pred |
+|:--------------------------------|:----|
+|Cagliari Calcio v AS Roma        |0-1  |
+|Hellas Verona v Atalanta         |0-1  |
+|Inter v Como 1907                |2-1  |
+|Lazio Roma v Bologna FC          |0-1  |
+|Pisa SC v Parma Calcio 1913      |1-0  |
+|SSC Napoli v Juventus            |1-0  |
+|Sassuolo Calcio v ACF Fiorentina |2-1  |
+|Torino FC v AC Milan             |0-2  |
+|US Cremonese v US Lecce          |1-0  |
+|Udinese Calcio v Genoa CFC       |2-1  |
